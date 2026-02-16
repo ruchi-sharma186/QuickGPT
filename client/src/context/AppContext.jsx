@@ -4,7 +4,7 @@ import { dummyChats, dummyUserData } from "../assets/assets";
 import axios from 'axios';
 import toast from "react-hot-toast";
 
-axios.defaults.baseURL = import.meta.env.VITE_SERVER_URL;
+axios.defaults.baseURL = "https://quickgpt-fyg9.onrender.com";
 // axios.defaults.baseURL = "http://localhost:3000";
 
 
